@@ -14,6 +14,7 @@ class course_info:
         return self.collegeName
 
 p1 = course_info("CS",3, "SCOE")
+p2 = course_info("AI,"4 ,"SCOE")
 print("Course name is :",p1.course_name())
 print("Duration is :",p1.time())
 print("College Name is :",p1.clgname())
