@@ -28,8 +28,8 @@ class circle_area:
 r = int(input("enter radius:")) 
 circle1 = circle_area(r)   
 
-print("Area of circle :", circle1.area())
-print("Perimeter of circle:", circle1.perimeter())
+print("Area of circle :", round(circle1.area())) #using  round function for round off values
+print("Perimeter of circle:",round( circle1.perimeter()))
 
 
 

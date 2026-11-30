@@ -1,4 +1,4 @@
-#Write a python program to add 2 numbers
+Write a python program to add 2 numbers
 # a = 23
 # b = 34
 # c = a + b
