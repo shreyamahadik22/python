@@ -13,21 +13,21 @@ while True:
         deposit(balance)
         amount = int(input("Enter amount to withdraw: "))
 
-        if amount > 0 and amount <= balance:
+    if amount > 0 and amount <= balance:
             balance = balance - amount
             print("Withdraw successful")
             print("Updated balance =", balance)
-        else:
+    else:
             print("Insufficient balance")
 
     elif choice == 2:
         amount = int(input("Enter amount to deposit: "))
 
-        if amount > 0:
+    if amount > 0:
             balance = balance + amount
             print("Deposit successful")
             print("Updated balance =", balance)
-        else:
+    else:
             print("Invalid amount")
 
     elif choice == 3:
@@ -35,7 +35,7 @@ while True:
 
     elif choice == 4:
         print("Thank you!")
-        break
+    break
 
     else:
         print("Invalid choice")
